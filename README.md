@@ -60,8 +60,8 @@ Aplikasi menggunakan beberapa komponen untuk menjalankan proses database dan mem
 
 ### Tampilan Utama
 
-![Tampilan Utama](screenshots/Tampilan%20Movie%20Watchlist.png)
+![Tampilan Utama](Screenshots/Tampilan%20Movie%20Watchlist.png)
 
 ### Tampilan Database di phpMyAdmin
 
-![Tampilan Database](screenshots/Tampilan%20di%20phpmyadmin.png)
+![Tampilan Database](Screenshots/Tampilan%20di%20phpmyadmin.png)
